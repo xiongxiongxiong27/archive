@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数字人文课程作业 · 期刊可视化成果</title>
+<style>
+  :root { --bg:#f7f5ef; --panel:#fff; --ink:#2b2b2b; --line:#e3dfd4; --accent:#6f4e37; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; line-height:1.6; }
+  .wrap { max-width:900px; margin:0 auto; padding:48px 24px 80px; }
+  header { border-bottom:2px solid var(--accent); padding-bottom:20px; margin-bottom:36px; }
+  h1 { margin:0 0 8px; font-size:28px; }
+  header p { margin:0; color:#666; font-size:15px; }
+  .card { display:block; background:var(--panel); border:1px solid var(--line); border-radius:10px;
+          padding:24px 28px; margin-bottom:18px; text-decoration:none; color:inherit;
+          box-shadow:0 2px 10px rgba(0,0,0,.04); transition:transform .15s, box-shadow .15s; }
+  .card:hover { transform:translateY(-2px); box-shadow:0 6px 20px rgba(0,0,0,.09); }
+  .card h2 { margin:0 0 8px; font-size:19px; color:var(--accent); }
+  .card p { margin:0; color:#555; font-size:14px; }
+  .tag { display:inline-block; background:#eee7d8; color:var(--accent); border-radius:20px;
+         padding:2px 12px; font-size:12px; margin-bottom:10px; }
+  footer { margin-top:40px; color:#888; font-size:13px; border-top:1px solid var(--line); padding-top:18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>数字人文课程作业 · 期刊可视化成果</h1>
+    <p>《人文社科期刊六圈层知识图谱》原图与多主体优化建议</p>
+  </header>
+
+  <a class="card" href="journal-map.html">
+    <span class="tag">成果一 · 原始可视化</span>
+    <h2>人文社科期刊六圈层知识图谱</h2>
+    <p>606 条苏州大学期刊目录 + 1987 条北大核心（2023）构成的极坐标知识图谱，支持缩放、拖拽、悬停、检索、跳转官网与导出 SVG。点击打开交互原图。</p>
+  </a>
+
+  <a class="card" href="optimization-proposal.html">
+    <span class="tag">成果二 · 优化建议</span>
+    <h2>期刊图谱多主体优化建议书</h2>
+    <p>面向学生、学校、研究人员三类使用者的优化方案：现状体检、一份数据三种视图原型、P0/P1/P2 改造路线与数字人文再思考。点击打开建议书。</p>
+  </a>
+
+  <footer>
+    仓库：xiongxiongxiong27/archive · 源文件为 HTML，本页由 GitHub Pages 提供在线预览。
+  </footer>
+</div>
+</body>
+</html>
